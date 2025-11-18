@@ -1,5 +1,7 @@
 # VidTrain
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17642370.svg)](https://doi.org/10.5281/zenodo.17642370)
+
 Train deep neural networks to analyze video data.
 
 ## Installation
